@@ -57,3 +57,11 @@ Single-context：根目录 `CONTEXT.md` + `docs/adr/`（按需懒创建；存在
 **wayfinder 面再订正（同轮重测）**：上一段「该图线现有 open 子票还有 `#407`／`#408`」已过期——nfmd-check 现 open 的 `wayfinder:*` issue 共 **41 张**（`wayfinder:grilling` 25／`wayfinder:research` 9／`wayfinder:task` 3／`wayfinder:prototype` 2／`wayfinder:map` 2），`#407`／`#408` 仍 open 但只是其中两张。⛔ 判据不变且已覆盖全部 41 张：**凡带 `wayfinder:*` 标签的 issue 一律不进本板**。同轮实测该仓非 wayfinder 的 open issue 只有 **2 张**（`#411`／`#449`，标签均为 `bug`）——⛔ 都不带 `ready-for-agent`，**不是本板供给**；板主若要本板接手，操作仍是给那张 issue 打 `ready-for-agent` 标签。
 
 **交付线读数订正（同轮重测）**：上面「该仓 PR 至 #126」「NFMD 侧的交付 PR 止于 #17（NFMA-10）」两处已过期——nfmd-check 侧 PR 现至 **#413**（该仓 PR 总数 275，末张 #413 于 2026-12-15T05:56:59Z 合入）；NFMD 侧此后另有 **5 张 NFMZ 交付 PR 全部已合入**：#18（NFMA-101 · 2026-10-23）／#19（NFMA-773 · 2026-11-12）／#20（NFMA-825 · 2026-11-13）／#21（NFMA-1009 · 2026-11-21）／#22（NFMA-1261 · 2026-12-15），现至 **#22**。⇒ 「NFMD 侧不再有交付 PR」的推论**不成立**：本仓仍承接 docs／chore 类交付（如本段订正）；**未变的是**标注／金标／评测／serve 工具链一律去 nfmd-check 开工。
+
+**稳定读数订正（2026-12-18 第 386 轮重测）**：上面三处读数已过期，且都是**会误导路由的稳定事实**（不是每几分钟变动的靶子）——① **nfmd-check 版本线**：上面写「现至 `v1.0.0`」，实测该仓 tag 末位为 **`v1.5.0`**（`v1.5.0`／`v1.4.0`／`v1.3.1`／`v1.3.0`／`v1.2.0`）；② **同名陷阱**：`docs/annotation/guideline.md` 的 nfmd-check 侧那份已由 11991 字节长到 **24877 字节**（NFMD 侧那份仍 4203 字节、未变——两侧仍按「NFMD 侧绑定 `uv run python -m etl.annotate`／nfmd-check 侧绑定 `uv run nfmd-annotate serve`」区分，字节数只作旁证）；③ **交付线读数**：NFMD 侧交付 PR 由「现至 #22」推进到 **#23**（NFMA-1263 · 2026-12-16T15:55:37Z 合入，落库 `f1af729`）。
+
+**wayfinder 面降级为带日期快照，不再逐轮追数字**：本轮实测 open 的 `wayfinder:*` issue 共 **27 张**（`wayfinder:grilling` 20／`wayfinder:map` 2／`wayfinder:prototype` 2／`wayfinder:task` 3／`wayfinder:research` 0），上面写的 41 张（grilling 25／research 9／task 3／prototype 2／map 2）是 2026-12-16 的快照。⛔ 该面由上游持续增删（3 天新建 38 张）⇒ **任何写死在这里的数字都会在几分钟内过期**；本仓只维护判据「凡带 `wayfinder:*` 标签的 issue 一律不进本板」，不维护计数。
+
+**本轮复核仍准的读数**（下一轮不必重复怀疑）：#409 已于 2026-12-15T05:28:21Z 以 `COMPLETED` 终态关闭；`ready-for-agent` 全历史 **23 张全部已关、open ＝ 0**；zrkl 全状态 issue 总数仍 ＝ 0；该仓非 wayfinder 的 open issue 仍为 **2 张**（`#411`／`#449`，标签均为 `bug`，都不带 `ready-for-agent` ⇒ 不是本板供给）；nfmd-check 侧 PR 仍至 **#413**、总数 275；NFMD 侧 tag 仍至 `v0.4.0`；指针表三条路径命中数（NFMD 0／nfmd-check 1）全对。
+
+⛔ 计数维护策略本身（继续逐轮订正 vs 改成带日期快照）仍是板主待答项（挂起卡 `9749fa9e`）；本段不预判该决策，只交付两种策略下都要做的那部分——把**稳定**事实订正到位、把**易变**数字降级为「快照＋判据」。
